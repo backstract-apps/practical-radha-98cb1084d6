@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: practical-radha-98cb1084d6-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: practical-radha-98cb1084d6
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
